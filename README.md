@@ -57,7 +57,31 @@ Best,
 Ash
 </details>
 
+## QR Quality Status
 
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="top" width="33%">
+        <img src=".docs/label-with-film.JPEG" alt="Label with UV film in September" width="240" />
+      </td>
+      <td align="center" valign="top" width="34%">
+        <img src=".docs/label-with-film-10-23.JPEG" alt="Label with UV film on October 23" width="240" />
+      </td>
+      <td align="center" valign="top" width="33%">
+        <img src=".docs/qr-quality-12-15.JPEG" alt="Label with UV film on December 15" width="240" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" align="center"><em>09/04 | 10/23 | 12/15</em></td>
+    </tr>
+    <tr>
+      <td colspan="3" align="center"><em>still scannable but camera had trouble recognizing</em></td>
+    </tr>
+  </table>
+</div>
+
+I would say using the UV film has around a 3 month lifespan, which is longer than the 6 - 8 weeks that was achieved with the UV spray. I could probably combine both for next time and see if I can squeeze out a bit more life. But ideally I'd have posters up from March to around October, so I'll probably have to end up doing a label refresh either way. With the scooter I just really don't mind at all though. It's something kind of fun to do.
 
 ## Closing thoughts
 
