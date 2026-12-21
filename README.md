@@ -5,45 +5,6 @@
 
 [metrics.trees4berwyn.org](https://metrics.trees4berwyn.org)
 
-- [qr-code-tracking](#qr-code-tracking)
-  - [Design](#design)
-  - [2026](#2026)
-    - [September Update](#september-update)
-      - [Project-Specific Thoughts](#project-specific-thoughts)
-        - [UV Damage is a Beast](#uv-damage-is-a-beast)
-        - [Data Highlights](#data-highlights)
-          - [Strong Engagement Areas](#strong-engagement-areas)
-          - [Weak Engagement Areas](#weak-engagement-areas)
-        - [Next Year's Efforts](#next-years-efforts)
-    - [Big Picture Thoughts](#big-picture-thoughts)
-        - [Berwyn's Layers of Systemic Problems](#berwyns-layers-of-systemic-problems)
-        - [Berwyn's Future](#berwyns-future)
-    - [July Update](#july-update)
-      - [The Birds and the Trees](#the-birds-and-the-trees)
-      - [2026 Weather is Crazyyy](#2026-weather-is-crazyyy)
-      - [Tree Damage from Weather Conditions](#tree-damage-from-weather-conditions)
-      - [Comms with Berwyn Tree Canopy Initiative](#comms-with-berwyn-tree-canopy-initiative)
-      - [Metrics Updates](#metrics-updates)
-      - [Reflections](#reflections)
-    - [May Update](#may-update)
-      - [Metrics Site Live](#metrics-site-live)
-        - [View 2022 Trees on Map](#view-2022-trees-on-map)
-        - [Activity](#activity)
-      - [Longevity Issues](#longevity-issues)
-    - [Software](#software)
-    - [Hardware](#hardware)
-    - [Deployment Notes](#deployment-notes)
-      - [Process](#process)
-        - [Prepping Posters](#prepping-posters)
-        - [Installing Posters](#installing-posters)
-      - [QR Scanning Competitors?!](#qr-scanning-competitors)
-      - [Poster Printing Service Comparison](#poster-printing-service-comparison)
-    - [Engagement Notes](#engagement-notes)
-  - [2025](#2025)
-    - [Hardware](#hardware-1)
-  - [Also See](#also-see)
-
-
 ## Design 
 
 ![](.docs/pi-to-server-v2.svg)
@@ -51,6 +12,71 @@
 ![](.docs/server-db-to-metrics.svg)
 
 ## 2026
+
+### December Update
+
+The next Tree Board meeting won't be until 2027; these are quarterly meetings, although we may schedule them more frequently should anything pop up. 
+
+The [BTCI](https://berwyntrees.org/get-involved/) group that meets monthly has the same people from the Tree Board (except for the board members who didn't show up at the first meeting), plus additional regulars.
+
+At the November BTCI meeting I opened the church/school doors early. We meet in a classroom at St. Mary's, which is just down the street from me. In the mornings before a meeting, I go to their office to pick up the key. Then I open up before the meetings in the evenings. Half the year we meet at this location, the other half we meet on the south side.
+
+The November BTCI meeting went ok. I felt like there's a general lack of direction this year. The main leader of the group has been away this year. 
+
+Matt (the nominated Tree Board chair) seemed to be kind of out of it at the BTCI meeting so I'm guessing he is going through something. Brianne and I had tried to contact him via email over the past 2 months but had received no response. He was also unable to give fully accurate information at the BTCI meeting when other members queried about what the City Arborist said at the group. Luckily Brianne and I were there to uhh, fact check him.
+
+After the meeting, I felt pretty energetic and sent an email out to the BTCI admin person and he forwarded onto the other attendees. 
+
+<details>
+<summary> The full email </summary>
+Hello Tree Lovers!
+
+I'm pleased with the turnout we had last night at yesterday's meeting that ran about 2 hours long! I was reflecting upon what was discussed and had a few thoughts to share with you all.
+
+The Long-Term
+1. We know the current administration (Lovero) doesn't prioritize trees. Trees don't provide immediate benefit or much gain from his perspective. Why should he care? Kick the can down the road. This is a great example of why societies don't benefit from having the same people in charge for long periods of time. Power is something that should be shared and passed around regularly. This is obviously an issue that extends far beyond our scope of tree-related concerns. I don't know if Berwyn has a great next candidate for Mayor but I suppose that goes beyond the scope of our group.
+
+2. Because of #1, I think it's important to set expectations accordingly. Matt reminded that Lovero isn't always going to be around and suggested we should be prepared for the next administration. This is a great consideration for the long-term and ties into the Tree Board, FOIAs and general pressure our group has been putting on the current admin. It leaves a paper trail of concerns and an inventory of folks who have useful knowledge, so that in the future a (hopefully) more tree-concerned administration can move more efficiently around these issues. 
+
+3. Not everyone cares about or wants trees, even if that mindset works against their own interests at a macro level. It is what it is, but other strategies for resident engagement might be worthwhile. To take a page out of political campaigns and modern news - exploiting the vulnerabilities of the human mind could be a means to an end. Hear me out - I don't mean anything sinister! For example, sounding alarm bells about increased electricity bills for A/C usage, potential gains of property values not being realized from reduced curb-appeal, etc. Get scary numbers in people's faces. Get people afraid. Get them concerned about their money and assets. Get them angry about missing money (no one likes to hear about missing money) and lack of transparency around their tax dollars. Fear and danger grabs attention more than goodwill, unfortunately. It sounds manipulative but these are strategies commonly utilized in political and marketing fields, with much success. Primate brain gonna primate.
+
+I will be trying to put out more tracking posters in 2027 specifically to bring more people to BTCI. Humanity's greatest strength is in numbers and our diversity of ideas coming together and evolving.
+
+The Short-Term
+Utilizing proper channels to enforce change is great. Additionally, we can probably add another toolkit to our arsenal to achieve more small wins in the meantime. I still like the idea that was floated at the Tree Board meeting about possibly partnering with Morton High School. Not only does getting younger generations involved and invested in their ecological community benefit us in the short term (hey free labor!) but it can have long-term benefits; these kids are going home to their property-owning Berwyn resident guardians. As with any political strategy, it certainly doesn't hurt to try and influence the next generations (for good cause).
+
+If we were able to procure our own viable saplings, maybe they could be slowly planted in parkways, whether "officially" or not, via volunteer labor. Real talk - I don't think anyone would need to worry about repercussions as long as the property owner is on board - tree-related business seems to be on the bottom of the list of priorities. In other words, I'm not really afraid of any "tree police". If the local government can lose $75,000 and get away with it, why should we hem and haw over particulars and compliance? Getting trees in the ground sooner rather than later by any means necessary is worthwhile to consider. With trees having such a long timeline to reach maturity, addressing the current canopy decline seems like the most viable strategic investment in my amateur - sometimes naive - opinion. The long-term hope is that help around maintenance will eventually come.
+
+Catch-Up
+For the rest of the group, I have attached a link below of the Tree Board's meeting notes. Thanks to Brianne and Cynthia for sending me their very-detailed notes, which were heavily utilized instead of my chicken scratch and scribbles:
+<redacted>
+
+Happy Thanksgiving to you all! See you at the next meeting!
+
+Best,
+Ash
+</details>
+
+
+
+## Closing thoughts
+
+I really enjoy how there is a feeling of community in the Chicagoland neighborhoods. I wonder if the large presence of older folks around here play a role in that. The cool thing is that even senior-aged folks here are pretty progressive. I got a Christmas card on my doorstep from an older woman in the group, who also has driven me to BTCI meetings on the south side. I got a holiday text from the snarky older guy Philip: "Happy Thanksgiving, grateful we still have a few trees left in Berwyn!". Philip stubboringly carries around a "dumb" brick phone and checks his email like once a month. He cracks me up.
+
+My violin teacher Ingrid is among the older folk in the Berwyn/Oak Park/Forest Park/River Forest area. She's recently started chipping away at convincing me to join the community orchestra with my violin. I'm thinking about it - she *says* it's only a 6 week commitment but sometimes these elders can be a bit wily. Regardless, it could be a good experience.
+
+### Fitzgerald's
+
+>Fitgerald's [was a hunting lodge from the early 1900's](https://www.fitzgeraldsnightclub.com/about/) and eventually turned into a music venue/restaurant. Sometimes on my evening walks I like just passing through the alley to hear what's playing. 
+
+So many people in the area have always recommended going to Fitzgerald's. I found it to be a fun time when we visited a couple times this summer. I'd forgotten how enjoyable and relaxing it is to be in front of live music (not big music concerts! too much!). In the winter Fitzgerald's has campfire stuff for families to come around and roast stuff over fires with live music. I'm hoping to catch one of their Charlie Brown shows this week. It's a few blocks away from me so I'm free to eat, drink, then walk on home after an hour or two.
+
+<div align="center">
+  <img src=".docs/fitzgeralds.png" width="350" />
+</div>
+
+
+---
 
 ### October Update
 
